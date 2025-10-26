@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+db/
+logs/
+marker_out/
+raw_docs/*
+!raw_docs/.gitkeep
+
+*.ipynb
+
+uv.lock
