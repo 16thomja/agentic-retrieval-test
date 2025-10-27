@@ -205,7 +205,8 @@ async def run_with_file_logging(
                     _jsonl(fjl, {"type": "assistant_message", "content": safe_json(content)})
 
             elif isinstance(ev, RawResponsesStreamEvent):
-                _jsonl(fjl, {"type": "raw_response_delta", "delta": safe_json(getattr(ev, "delta", None))})
+                pass
+                #_jsonl(fjl, {"type": "raw_response_delta", "delta": safe_json(getattr(ev, "delta", None))})
 
         final_output_text = stream.final_output or final_output_text
         if not isinstance(final_output_text, str):
